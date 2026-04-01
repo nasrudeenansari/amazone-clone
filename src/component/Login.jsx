@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "../Login.css";
 import logo from "../img/logo.png";
 import { Link, useHistory } from "react-router-dom";
-import { auth } from "../firebase";
+// import { auth } from "../firebase";
 
 export default function Login() {
   const history = useHistory();
@@ -10,26 +10,26 @@ export default function Login() {
   const [password, setPassword] = useState("");
   const signIn = (e) => {
     e.preventDefault();
-    auth
-    .signInWithEmailAndPassword(email, password)
-    .then((auth)=>{
-        history.push('/')
-    })
-    .catch((error)=>{
-        alert(error.message) 
-    });
+    // auth
+    // .signInWithEmailAndPassword(email, password)
+    // .then((auth)=>{
+    //     history.push('/')
+    // })
+    // .catch((error)=>{
+    //     alert(error.message)
+    // });
   };
 
   const register = (e) => {
     e.preventDefault();
-    auth
-      .createUserWithEmailAndPassword(email, password)
-      .then((auth) => {
-        if (auth) {
-          history.push("/");
-        }
-      })
-      .catch((error) => alert(error.message));
+    // auth
+    //   .createUserWithEmailAndPassword(email, password)
+    //   .then((auth) => {
+    //     if (auth) {
+    //       history.push("/");
+    //     }
+    //   })
+    //   .catch((error) => alert(error.message));
   };
 
   return (
